@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f7f4" />
+    <meta name="description" content="Explore the latest Samsung Galaxy phones, tablets, watches and earbuds." />
+    <title>Samsung — Galaxy, all in one place</title>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>Meet your next Galaxy</span>
+      <a href="#featured">Explore the collection <span aria-hidden="true">↗</span></a>
+    </div>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Samsung home">SAMSUNG</a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#shop" data-nav-category="All">Shop</a>
+        <a href="#shop" data-nav-category="Phones">Phones</a>
+        <a href="#shop" data-nav-category="Wearables">Wearables</a>
+        <a href="#shop" data-nav-category="Tablets">Tablets</a>
+      </nav>
+      <div class="header-actions">
+        <label class="search-box">
+          <span class="sr-only">Search products</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <input id="search" type="search" placeholder="Search" autocomplete="off" />
+        </label>
+        <button class="bag-button" id="open-bag" type="button" aria-label="Open shopping bag, 0 items">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg>
+          <span class="bag-count" id="bag-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" id="featured" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> THE NEW GALAXY COLLECTION</p>
+          <h1 id="hero-title">A little more<br />you, <span>every day.</span></h1>
+          <p class="hero-description">Big ideas, beautifully connected. Find the Galaxy that fits your world.</p>
+          <a class="hero-cta" href="#shop">Find your Galaxy <span aria-hidden="true">↘</span></a>
+          <div class="hero-note"><span class="note-line"></span> Designed to move with you</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          <div class="hero-spark spark-one">✳</div><div class="hero-spark spark-two">✳</div>
+          <div class="hero-device hero-device-back"><div class="hero-camera camera-a"></div><div class="hero-camera camera-b"></div><div class="hero-camera camera-c"></div><div class="hero-flash"></div><span>Galaxy</span></div>
+          <div class="hero-device hero-device-front"><div class="hero-screen-glow"></div><div class="hero-screen-time">9:41</div><div class="hero-screen-date">Wednesday, May 21</div><div class="hero-screen-sun"></div><div class="hero-screen-wave wave-one"></div><div class="hero-screen-wave wave-two"></div><div class="hero-screen-dock"></div></div>
+          <div class="hero-caption"><span>Galaxy S Series</span><span class="caption-dot"></span><span>Made for the moment</span></div>
+          <div class="hero-side-label">GALAXY / 2025</div>
+        </div>
+        <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-arrow" aria-hidden="true">↓</span><span class="hero-index">01 <i>/</i> 04</span></div>
+      </section>
+
+      <section class="shop-section" id="shop" aria-labelledby="shop-title">
+        <div class="section-heading">
+          <div><p class="eyebrow muted-eyebrow">THE GALAXY EDIT</p><h2 id="shop-title">Find your next <span>favorite.</span></h2></div>
+          <p class="section-intro">Good design. Great technology.<br />A whole lot of possibility.</p>
+        </div>
+        <div class="shop-toolbar">
+          <div class="category-list" id="categories" role="group" aria-label="Filter products by category"></div>
+          <span class="results-count" id="results-count" aria-live="polite"></span>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-symbol" aria-hidden="true">⌕</span>
+          <h3>No matches just yet</h3>
+          <p>Try another search or choose a different category.</p>
+          <button type="button" id="reset-filters">See all products</button>
+        </div>
+      </section>
+
+      <section class="promise-strip" aria-label="Shopping benefits">
+        <div><span class="promise-icon">↗</span><p><strong>Free delivery</strong><br />On every order</p></div>
+        <div><span class="promise-icon">↻</span><p><strong>Easy returns</strong><br />Shop with confidence</p></div>
+        <div><span class="promise-icon">◇</span><p><strong>Trade in & save</strong><br />Make room for new</p></div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="wordmark footer-wordmark" href="#top">SAMSUNG</a><span>Do what you can't.</span><span>© 2025 Samsung Electronics</span></footer>
+
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside class="bag-drawer" id="bag-drawer" role="dialog" aria-modal="true" aria-labelledby="bag-title" hidden>
+      <div class="drawer-heading"><div><p class="eyebrow muted-eyebrow">YOUR PICKS</p><h2 id="bag-title">Your bag <span id="drawer-item-count">(0)</span></h2></div><button class="close-button" id="close-bag" type="button" aria-label="Close shopping bag">×</button></div>
+      <div class="bag-items" id="bag-items"></div>
+      <div class="bag-empty" id="bag-empty"><span aria-hidden="true">✳</span><h3>Your bag is waiting</h3><p>Find something that feels like you.</p><button class="drawer-shop" id="drawer-shop" type="button">Explore products <span aria-hidden="true">↗</span></button></div>
+      <div class="bag-footer" id="bag-footer" hidden><div class="subtotal-row"><span>Subtotal</span><strong id="subtotal"></strong></div><p>Shipping and taxes calculated at checkout.</p><button class="checkout-button" id="checkout" type="button">Continue to checkout <span aria-hidden="true">→</span></button><span class="checkout-note">Demo storefront · checkout is not connected</span></div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
